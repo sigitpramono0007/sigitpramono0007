@@ -47,6 +47,21 @@ Hi! I'm **Sigit Pramono**, an RPL (Software Engineering) student who enjoys expl
 
 ---
 
+## 📚 Currently Learning
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Web_Development-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</p>
+
+<p align="center">
+  <i>Learning something new every day.</i>
+</p>
+
+---
+
 ## 📊 GitHub Statistics
 
 <p align="center">
