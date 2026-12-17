@@ -70,12 +70,12 @@ Hi! I'm **Sigit Pramono**, an RPL (Software Engineering) student who enjoys expl
 
 ## 🎯 Current Goals
 
-- [ ] Improve my programming skills
+- [x] Improve my programming skills
 - [ ] Build more Flutter applications
 - [ ] Master HTML, CSS, and JavaScript
-- [ ] Learn modern web development
-- [ ] Create useful real-world projects
-- [ ] Explore business and investment opportunities
+- [x] Learn modern web development
+- [x] Create useful real-world projects
+- [x] Explore business and investment opportunities
 
 ---
 
