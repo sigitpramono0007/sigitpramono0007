@@ -62,6 +62,31 @@ Hi! I'm **Sigit Pramono**, an RPL (Software Engineering) student who enjoys expl
 
 ---
 
+## 🚀 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/sigitpramono0007">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sigitpramono0007&repo=convertify&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/sigitpramono0007">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sigitpramono0007&repo=litle-room-of-ideas&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
+
+<p align="center">
+  <i>More projects coming soon...</i>
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=sigitpramono0007&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=4" width="100%" />
+</p>
+
+---
+
 ## 📊 GitHub Statistics
 
 <p align="center">
@@ -91,6 +116,14 @@ Hi! I'm **Sigit Pramono**, an RPL (Software Engineering) student who enjoys expl
 - [x] Learn modern web development
 - [x] Create useful real-world projects
 - [x] Explore business and investment opportunities
+
+---
+
+## 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sigitpramono0007&label=Profile%20Views&color=00D9FF&style=for-the-badge" />
+</p>
 
 ---
 
