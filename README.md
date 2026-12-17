@@ -82,16 +82,16 @@ Hi! I'm **Sigit Pramono**, an RPL (Software Engineering) student who enjoys expl
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/sigitpramono0007">
+  <a href="https://github.com/sigitpramono0007" target="blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://wa.me/6281270282955">
+  <a href="https://wa.me/6281270282955" target="blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
   </a>
-  <a href="https://instagram.com/sigitpramono24">
+  <a href="https://instagram.com/sigitpramono24" target="blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="https://www.tiktok.com/@spram_">
+  <a href="https://www.tiktok.com/@spram_" target="blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
   </a>
 </p>
