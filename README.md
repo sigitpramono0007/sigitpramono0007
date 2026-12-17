@@ -68,8 +68,8 @@ Hi! I'm **Sigit Pramono**, an RPL (Software Engineering) student who enjoys expl
   <a href="https://github.com/sigitpramono0007/teduh-coffee-shop" target="_blank" rel="noopener noreferrer">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=sigitpramono0007&repo=teduh-coffee-shop&theme=tokyonight&hide_border=true" alt="Teduh Coffee Shop" />
   </a>
-  <a href="https://github.com/sigitpramono0007/litle-room-of-ideas" target="_blank" rel="noopener noreferrer">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sigitpramono0007&repo=litle-room-of-ideas&theme=tokyonight&hide_border=true" alt="Little Room of Ideas" />
+  <a href="https://github.com/sigitpramono0007/smk-muhammadiyah-1-yog" target="_blank" rel="noopener noreferrer">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sigitpramono0007&repo=smk-muhammadiyah-1-yog&theme=tokyonight&hide_border=true" alt="SMK Muhammadiyah 1 Yogyakarta" />
   </a>
 </p>
 
