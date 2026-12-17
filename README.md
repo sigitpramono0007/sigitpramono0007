@@ -82,7 +82,7 @@ Hi! I'm **Sigit Pramono**, an RPL (Software Engineering) student who enjoys expl
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sigitpramono0007&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=4" width="100%" />
+  <img src="https://gitshine.com/trophy?username=sigitpramono0007&theme=tokyonight&no-frame=true&no-bg=true&column=4" width="100%" alt="GitHub Trophies" />
 </p>
 
 ---
