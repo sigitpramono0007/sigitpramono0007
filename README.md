@@ -65,11 +65,11 @@ Hi! I'm **Sigit Pramono**, an RPL (Software Engineering) student who enjoys expl
 ## 🚀 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/sigitpramono0007">
-    <img src="https://github.com/sigitpramono0007/litle-room-of-ideas" />
+  <a href="https://github.com/sigitpramono0007/teduh-coffee-shop" target="_blank" rel="noopener noreferrer">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sigitpramono0007&repo=teduh-coffee-shop&theme=tokyonight&hide_border=true" alt="Teduh Coffee Shop" />
   </a>
-  <a href="https://github.com/sigitpramono0007">
-    <img src="https://github.com/sigitpramono0007/teduh-coffee-shop" />
+  <a href="https://github.com/sigitpramono0007/litle-room-of-ideas" target="_blank" rel="noopener noreferrer">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sigitpramono0007&repo=litle-room-of-ideas&theme=tokyonight&hide_border=true" alt="Little Room of Ideas" />
   </a>
 </p>
 
