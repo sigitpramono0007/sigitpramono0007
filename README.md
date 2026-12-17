@@ -85,13 +85,13 @@ Hi! I'm **Sigit Pramono**, an RPL (Software Engineering) student who enjoys expl
   <a href="https://github.com/sigitpramono0007">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://wa.me/62XXXXXXXXXX">
+  <a href="https://wa.me/6281270282955">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
   </a>
-  <a href="https://instagram.com/USERNAME">
+  <a href="https://instagram.com/sigitpramono24">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="https://www.tiktok.com/@USERNAME">
+  <a href="https://www.tiktok.com/@spram_">
     <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
   </a>
 </p>
